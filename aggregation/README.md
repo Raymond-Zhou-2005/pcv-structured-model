@@ -78,12 +78,17 @@ These are deterministic comparisons under the study assumptions.
 | interactions.csv | 1,200 | Paired changes in signed and absolute errors when mechanisms change |
 | net_benefit.csv | 144 | Savings and QALY differences, positive crossover in USD per QALY where defined |
 
-Figs 1–2 depict the clinical and mathematical structures. Fig 4 uses
-revision/data and revision/outputs for CTMC, manufactured solution and
-refinement checks. Figs 5–7 use the state, herd, monthly, factorial, Shapley,
-interaction and schedule outputs under research/inputs/Final/outputs.
-Fig 8 combines those outputs with the sensitivity, AOM and mortality tables
-in revision/data. The drawing scripts also generate TIFFs locally.
+| Figure | Source |
+|---|---|
+| 1–2 | Clinical pathways and mathematical representations in draw_panels.py |
+| 3 | swap.csv and contrasts.csv from this analysis, rendered by draw_aggregation.py |
+| 4 | Final/outputs/runs, including states.npz, herd.csv and monthly.csv |
+| 5 | Final/outputs factorial, Shapley, herd contribution and interaction tables |
+| 6 | Final/outputs/schedules.csv |
+| 7 | revision/data sensitivity, AOM and mortality tables plus Final/outputs/factorial.csv |
+| 8 | revision/data CTMC, manufactured solution and refinement tables plus revision/outputs absorbing-event and replicate tables |
+
+Final/outputs is under research/inputs. Both drawing scripts also generate TIFFs locally.
 
 ## Reproduction record
 
