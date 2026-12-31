@@ -5,7 +5,17 @@ The manuscript links continuous-time probability dynamics, cohort ODEs and
 age–calendar transport under matched conditions, then illustrates the structure
 with three separately evaluated PCV product scenarios.
 
-The manuscript-linked version is **v1.0.1 (2026-11-03)**:
+## Current eight-figure analysis
+
+See **[aggregation/](aggregation/)** for the age–dose reconstruction experiments,
+proof, source tables, figure scripts, all eight current PDF and editable SVG
+figures, and commands for regeneration and verification. The current draft
+is distributed separately. The paper, PDFs and figure numbering described
+below belong to the archived version.
+
+## November 2026 archive
+
+The archived version is **v1.0.1 (2026-11-03)**:
 [fixed release and download assets](https://github.com/Raymond-Zhou-2005/pcv-structured-model/releases/tag/v1.0.1).
 It incorporates the 2026-11-03-r1 manuscript, mathematical arguments,
 publication-sized figures and saved-trajectory CFR audit. The 144 simulation

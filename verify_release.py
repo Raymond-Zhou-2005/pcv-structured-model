@@ -10,7 +10,7 @@ def included(path):
     relative = path.relative_to(ROOT)
     return (path.is_file() and path.name != 'release_manifest.json'
             and not any(part in {'.git', '__pycache__', '.venv'} for part in relative.parts)
-            and not relative.as_posix().startswith('checks/logs/')
+            and not relative.as_posix().startswith(('checks/logs/', 'aggregation/build/'))
             and path.suffix not in {'.zip', '.pyc', '.pyo'})
 
 

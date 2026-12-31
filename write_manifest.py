@@ -9,12 +9,12 @@ def main():
         if not p.is_file():continue
         rel=p.relative_to(ROOT)
         if p.name=='release_manifest.json' or any(x in rel.parts for x in ['.git','__pycache__','.venv']):continue
-        if rel.as_posix().startswith('checks/logs/') or p.suffix in ['.zip','.pyc','.pyo']:continue
+        if rel.as_posix().startswith(('checks/logs/', 'aggregation/build/')) or p.suffix in ['.zip','.pyc','.pyo']:continue
         files.append(dict(path=rel.as_posix(),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
-    result=dict(release='v1.0.1',repository='https://github.com/Raymond-Zhou-2005/pcv-structured-model',
-                release_date='2026-11-03',publication_status='versioned public research release',
-                base_release='v1.0.0',base_commit='6e9885d8c605a10fb2e73a27288c2d48d3968cdf',
-                manifest_scope='All retained release files except this manifest, transient logs, caches and nested ZIPs',
+    result=dict(release='aggregation-2027-01-01',repository='https://github.com/Raymond-Zhou-2005/pcv-structured-model',
+                release_date='2027-01-01',publication_status='versioned public research release',
+                base_release='v1.0.1',base_commit='e9694477f7604eccc8933e79c5118098af9ce8d3',
+                manifest_scope='All retained release files except this manifest, local aggregation builds, transient logs, caches and nested ZIPs',
                 evidence_scope='Arithmetic and computational reproducibility; empirical parameter qualifications remain in the ledgers',
                 files=files)
     (ROOT/'release_manifest.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
